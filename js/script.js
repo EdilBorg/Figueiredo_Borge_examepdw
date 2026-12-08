@@ -1,0 +1,93 @@
+/* JavaScript básico - CasaNova Imobiliária */
+
+/* Função para validar o formulário de contacto */
+function validarFormulario() {
+    var nome = document.getElementById("nome").value;
+    var email = document.getElementById("email").value;
+    var telefone = document.getElementById("telefone").value;
+    var mensagem = document.getElementById("mensagem").value;
+    var tipo = document.getElementById("tipo").value;
+
+    var temErro = false;
+    var mensagemErro = "";
+
+    /* Verificar campos obrigatórios */
+    if (nome == "") {
+        temErro = true;
+        mensagemErro = mensagemErro + "O nome é obrigatório.\n";
+    }
+
+    if (email == "") {
+        temErro = true;
+        mensagemErro = mensagemErro + "O email é obrigatório.\n";
+    } else {
+        /* Verificar se tem @ no email */
+        if (email.indexOf("@") == -1) {
+            temErro = true;
+            mensagemErro = mensagemErro + "O email deve conter @.\n";
+        }
+    }
+
+    if (telefone == "") {
+        temErro = true;
+        mensagemErro = mensagemErro + "O telefone é obrigatório.\n";
+    } else {
+        /* Verificar se tem exatamente 9 dígitos */
+        if (telefone.length != 9 || isNaN(telefone)) {
+            temErro = true;
+            mensagemErro = mensagemErro + "O telefone deve ter exatamente 9 dígitos.\n";
+        }
+    }
+
+    if (tipo == "") {
+        temErro = true;
+        mensagemErro = mensagemErro + "Selecione o tipo de imóvel.\n";
+    }
+
+    if (mensagem == "") {
+        temErro = true;
+        mensagemErro = mensagemErro + "A mensagem é obrigatória.\n";
+    }
+
+    /* Se tiver erro, mostra alerta e impede o envio */
+    if (temErro == true) {
+        alert(mensagemErro);
+        return false;
+    } else {
+        alert("Mensagem enviada com sucesso! Entraremos em contacto em breve.");
+        return true;
+    }
+}
+
+/* Função para filtrar os imóveis na tabela */
+function filtrarImoveis() {
+    var filtro = document.getElementById("filtro-tipo").value;
+    var linhas = document.getElementsByClassName("linha-imovel");
+    var i;
+
+    for (i = 0; i < linhas.length; i++) {
+        var tipoImovel = linhas[i].getAttribute("data-tipo");
+
+        if (filtro == "todos" || filtro == tipoImovel) {
+            linhas[i].style.display = "";
+        } else {
+            linhas[i].style.display = "none";
+        }
+    }
+}
+
+/* Função para agendar visita (alteração dinâmica da página) */
+function agendarVisita(nomeImovel) {
+    var lista = document.getElementById("lista-visitas");
+    var item = document.createElement("li");
+    item.innerHTML = nomeImovel + " - Visita marcada";
+    lista.appendChild(item);
+    alert("Visita agendada para: " + nomeImovel);
+}
+
+/* Função para limpar a lista de visitas */
+function limparVisitas() {
+    var lista = document.getElementById("lista-visitas");
+    lista.innerHTML = "";
+    alert("Lista de visitas limpa.");
+}

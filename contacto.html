@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - CasaNova Imobiliária</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo">CasaNova Imobiliária</div>
+        <p>O seu próximo lar começa aqui</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre Nós</a></li>
+            <li><a href="servicos.html">Imóveis</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Contacte-nos</h1>
+
+        <h2>Informações de Contacto</h2>
+        <ul>
+            <li><strong>Telefone:</strong> 84 123 4567</li>
+            <li><strong>Email:</strong> info@casanova.co.mz</li>
+            <li><strong>Morada:</strong> Avenida 24 de Julho, Maputo</li>
+            <li><strong>Horário:</strong> Segunda a Sexta - 08h às 17h</li>
+        </ul>
+
+        <h2>Formulário de Contacto</h2>
+        <form class="formulario" onsubmit="return validarFormulario()">
+            <!-- Campo 1: Nome (text) -->
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Escreva o seu nome">
+
+            <!-- Campo 2: Email (email) -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="exemplo@email.com">
+
+            <!-- Campo 3: Telefone (tel) -->
+            <label for="telefone">Telefone (9 dígitos):</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="841234567" maxlength="9">
+
+            <!-- Campo 4: Select -->
+            <label for="tipo">Tipo de imóvel que procura:</label>
+            <select id="tipo" name="tipo">
+                <option value="">-- Selecione --</option>
+                <option value="apartamento">Apartamento</option>
+                <option value="casa">Casa</option>
+                <option value="terreno">Terreno</option>
+                <option value="outro">Outro</option>
+            </select>
+
+            <!-- Campo 5: Textarea -->
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Escreva a sua mensagem aqui..."></textarea>
+
+            <!-- Campo 6: Radio -->
+            <label>Preferência de contacto:</label>
+            <div class="radio-group">
+                <input type="radio" id="pref-telefone" name="preferencia" value="telefone" checked>
+                <label for="pref-telefone">Telefone</label>
+
+                <input type="radio" id="pref-email" name="preferencia" value="email">
+                <label for="pref-email">Email</label>
+            </div>
+
+            <br><br>
+            <button type="submit" class="btn">Enviar Mensagem</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>CasaNova Imobiliária &copy; 2026</p>
+        <p>Telefone: 84 123 4567 | Email: info@casanova.co.mz</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

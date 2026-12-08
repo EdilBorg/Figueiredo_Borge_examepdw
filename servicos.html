@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imóveis - CasaNova Imobiliária</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo">CasaNova Imobiliária</div>
+        <p>O seu próximo lar começa aqui</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre Nós</a></li>
+            <li><a href="servicos.html">Imóveis</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Imóveis Disponíveis</h1>
+        <p>Consulte a nossa lista de imóveis. Use o filtro para encontrar o tipo que procura e clique em "Agendar Visita".</p>
+
+        <!-- Filtro -->
+        <div class="filtro">
+            <label for="filtro-tipo">Filtrar por tipo:</label>
+            <select id="filtro-tipo" onchange="filtrarImoveis()">
+                <option value="todos">Todos</option>
+                <option value="apartamento">Apartamento</option>
+                <option value="casa">Casa</option>
+                <option value="terreno">Terreno</option>
+            </select>
+        </div>
+
+        <!-- Tabela de imóveis -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Imóvel</th>
+                    <th>Tipo</th>
+                    <th>Localização</th>
+                    <th>Preço</th>
+                    <th>Ação</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="linha-imovel" data-tipo="casa">
+                    <td>Casa com jardim</td>
+                    <td>Casa</td>
+                    <td>Maputo</td>
+                    <td>4.500.000 MT</td>
+                    <td><button class="btn" onclick="agendarVisita('Casa com jardim - Maputo')">Agendar Visita</button></td>
+                </tr>
+                <tr class="linha-imovel" data-tipo="apartamento">
+                    <td>Apartamento T2</td>
+                    <td>Apartamento</td>
+                    <td>Matola</td>
+                    <td>2.800.000 MT</td>
+                    <td><button class="btn" onclick="agendarVisita('Apartamento T2 - Matola')">Agendar Visita</button></td>
+                </tr>
+                <tr class="linha-imovel" data-tipo="casa">
+                    <td>Moradia com piscina</td>
+                    <td>Casa</td>
+                    <td>Boane</td>
+                    <td>6.200.000 MT</td>
+                    <td><button class="btn" onclick="agendarVisita('Moradia com piscina - Boane')">Agendar Visita</button></td>
+                </tr>
+                <tr class="linha-imovel" data-tipo="terreno">
+                    <td>Terreno 500m²</td>
+                    <td>Terreno</td>
+                    <td>Marracuene</td>
+                    <td>950.000 MT</td>
+                    <td><button class="btn" onclick="agendarVisita('Terreno 500m² - Marracuene')">Agendar Visita</button></td>
+                </tr>
+                <tr class="linha-imovel" data-tipo="apartamento">
+                    <td>Apartamento T3</td>
+                    <td>Apartamento</td>
+                    <td>Maputo</td>
+                    <td>3.900.000 MT</td>
+                    <td><button class="btn" onclick="agendarVisita('Apartamento T3 - Maputo')">Agendar Visita</button></td>
+                </tr>
+                <tr class="linha-imovel" data-tipo="casa">
+                    <td>Casa de campo</td>
+                    <td>Casa</td>
+                    <td>Namaacha</td>
+                    <td>3.100.000 MT</td>
+                    <td><button class="btn" onclick="agendarVisita('Casa de campo - Namaacha')">Agendar Visita</button></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Lista dinâmica de visitas -->
+        <h2>Visitas Marcadas</h2>
+        <ul id="lista-visitas">
+            <!-- Os itens são adicionados pelo JavaScript -->
+        </ul>
+        <button class="btn" onclick="limparVisitas()">Limpar Lista</button>
+    </main>
+
+    <footer>
+        <p>CasaNova Imobiliária &copy; 2026</p>
+        <p>Telefone: 84 123 4567 | Email: info@casanova.co.mz</p>
+        <p><a href="contacto.html">Fale connosco</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
