@@ -8,7 +8,7 @@
 </head>
 <body>
     <header>
-        <div class="logo">CasaNova Imobiliária</div>
+        <p class="logo">CasaNova Imobiliária</p>
         <p>O seu próximo lar começa aqui</p>
     </header>
 
@@ -25,18 +25,14 @@
         <h1>Imóveis Disponíveis</h1>
         <p>Consulte a nossa lista de imóveis. Use o filtro para encontrar o tipo que procura e clique em "Agendar Visita".</p>
 
-        <!-- Filtro -->
-        <div class="filtro">
-            <label for="filtro-tipo">Filtrar por tipo:</label>
-            <select id="filtro-tipo" onchange="filtrarImoveis()">
-                <option value="todos">Todos</option>
-                <option value="apartamento">Apartamento</option>
-                <option value="casa">Casa</option>
-                <option value="terreno">Terreno</option>
-            </select>
-        </div>
+        <label for="filtro-tipo">Filtrar por tipo:</label>
+        <select id="filtro-tipo" onchange="filtrarImoveis()">
+            <option value="todos">Todos</option>
+            <option value="apartamento">Apartamento</option>
+            <option value="casa">Casa</option>
+            <option value="terreno">Terreno</option>
+        </select>
 
-        <!-- Tabela de imóveis -->
         <table>
             <thead>
                 <tr>
@@ -93,10 +89,8 @@
             </tbody>
         </table>
 
-        <!-- Lista dinâmica de visitas -->
         <h2>Visitas Marcadas</h2>
         <ul id="lista-visitas">
-            <!-- Os itens são adicionados pelo JavaScript -->
         </ul>
         <button class="btn" onclick="limparVisitas()">Limpar Lista</button>
     </main>

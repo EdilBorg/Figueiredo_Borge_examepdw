@@ -8,7 +8,7 @@
 </head>
 <body>
     <header>
-        <div class="logo">CasaNova Imobiliária</div>
+        <p class="logo">CasaNova Imobiliária</p>
         <p>O seu próximo lar começa aqui</p>
     </header>
 
@@ -34,19 +34,15 @@
 
         <h2>Formulário de Contacto</h2>
         <form class="formulario" onsubmit="validarFormulario(event)">
-            <!-- Campo 1: Nome (text) -->
             <label for="nome">Nome completo:</label>
             <input type="text" id="nome" name="nome" placeholder="Escreva o seu nome">
 
-            <!-- Campo 2: Email (email) -->
             <label for="email">Email:</label>
             <input type="email" id="email" name="email" placeholder="exemplo@email.com">
 
-            <!-- Campo 3: Telefone (tel) -->
             <label for="telefone">Telefone (9 dígitos):</label>
             <input type="tel" id="telefone" name="telefone" placeholder="841234567" maxlength="9">
 
-            <!-- Campo 4: Select -->
             <label for="tipo">Tipo de imóvel que procura:</label>
             <select id="tipo" name="tipo">
                 <option value="">-- Selecione --</option>
@@ -56,19 +52,15 @@
                 <option value="outro">Outro</option>
             </select>
 
-            <!-- Campo 5: Textarea -->
             <label for="mensagem">Mensagem:</label>
             <textarea id="mensagem" name="mensagem" placeholder="Escreva a sua mensagem aqui..."></textarea>
 
-            <!-- Campo 6: Radio -->
             <label>Preferência de contacto:</label>
-            <div class="radio-group">
-                <input type="radio" id="pref-telefone" name="preferencia" value="telefone" checked>
-                <label for="pref-telefone">Telefone</label>
+            <input type="radio" id="pref-telefone" name="preferencia" value="telefone" checked>
+            <label for="pref-telefone">Telefone</label>
 
-                <input type="radio" id="pref-email" name="preferencia" value="email">
-                <label for="pref-email">Email</label>
-            </div>
+            <input type="radio" id="pref-email" name="preferencia" value="email">
+            <label for="pref-email">Email</label>
 
             <br><br>
             <button type="submit" class="btn">Enviar Mensagem</button>
