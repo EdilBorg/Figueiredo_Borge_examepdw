@@ -134,13 +134,16 @@ table tbody tr:hover {
 
 /* Formulário */
 .formulario {
-    max-width: 500px;
+    max-width: 520px;
+    margin-top: 10px;
 }
 
 .formulario label {
     display: block;
-    margin-top: 14px;
+    margin-top: 16px;
+    margin-bottom: 4px;
     font-weight: bold;
+    color: #1a3c34;
 }
 
 .formulario input[type="text"],
@@ -149,25 +152,43 @@ table tbody tr:hover {
 .formulario select,
 .formulario textarea {
     width: 100%;
-    padding: 10px;
-    margin-top: 5px;
+    padding: 12px;
+    margin-top: 4px;
     border: 1px solid #ccc;
-    border-radius: 5px;
+    border-radius: 6px;
+    font-size: 15px;
 }
 
 .formulario textarea {
-    height: 100px;
+    height: 110px;
     resize: vertical;
 }
 
 .formulario input[type="radio"] {
-    margin: 10px 5px 10px 0;
+    margin: 12px 6px 12px 0;
+    transform: scale(1.1);
 }
 
 .formulario input[type="radio"] + label {
     display: inline;
     font-weight: normal;
-    margin-right: 15px;
+    margin-right: 20px;
+    color: #333;
+}
+
+.formulario .btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 15px;
+}
+
+/* Lista de contactos */
+main ul {
+    margin: 15px 0 25px 20px;
+}
+
+main ul li {
+    margin-bottom: 8px;
 }
 
 /* Lista de visitas - seletor de ID */
