@@ -1,7 +1,7 @@
 /* JavaScript básico - CasaNova Imobiliária */
 
 /* Função para validar o formulário de contacto */
-function validarFormulario() {
+function validarFormulario(event) {
     var nome = document.getElementById("nome").value;
     var email = document.getElementById("email").value;
     var telefone = document.getElementById("telefone").value;
@@ -49,13 +49,12 @@ function validarFormulario() {
         mensagemErro = mensagemErro + "A mensagem é obrigatória.\n";
     }
 
-    /* Se tiver erro, mostra alerta e impede o envio */
+    /* Se tiver erro, usa preventDefault() e mostra o alerta */
     if (temErro == true) {
+        event.preventDefault();
         alert(mensagemErro);
-        return false;
     } else {
         alert("Mensagem enviada com sucesso! Entraremos em contacto em breve.");
-        return true;
     }
 }
 
