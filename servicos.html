@@ -23,7 +23,7 @@
 
     <main>
         <h1>Imóveis Disponíveis</h1>
-        <p>Consulte a nossa lista de imóveis. Use o filtro para encontrar o tipo que procura e clique em "Agendar Visita".</p>
+        <p>Consulte a nossa lista de imóveis. Use o filtro para encontrar o tipo que procura e clique em Contactar.</p>
 
         <label for="filtro-tipo">Filtrar por tipo:</label>
         <select id="filtro-tipo" onchange="filtrarImoveis()">
@@ -45,59 +45,54 @@
             </thead>
             <tbody>
                 <tr class="linha-imovel" data-tipo="casa">
-                    <td>Casa com jardim</td>
+                    <td>Casa com jardim - 3 quartos, com espaço exterior</td>
                     <td>Casa</td>
                     <td>Maputo</td>
-                    <td>4.500.000 MT</td>
-                    <td><button class="btn" onclick="agendarVisita('Casa com jardim - Maputo')">Agendar Visita</button></td>
+                    <td><strong>4.500.000 MT</strong></td>
+                    <td><a href="contacto.html" class="btn">Contactar</a></td>
                 </tr>
                 <tr class="linha-imovel" data-tipo="apartamento">
-                    <td>Apartamento T2</td>
+                    <td>Apartamento T2 - moderno e bem localizado</td>
                     <td>Apartamento</td>
                     <td>Matola</td>
-                    <td>2.800.000 MT</td>
-                    <td><button class="btn" onclick="agendarVisita('Apartamento T2 - Matola')">Agendar Visita</button></td>
+                    <td><strong>2.800.000 MT</strong></td>
+                    <td><a href="contacto.html" class="btn">Contactar</a></td>
                 </tr>
                 <tr class="linha-imovel" data-tipo="casa">
-                    <td>Moradia com piscina</td>
+                    <td>Moradia com piscina - 4 quartos, zona sossegada</td>
                     <td>Casa</td>
                     <td>Boane</td>
-                    <td>6.200.000 MT</td>
-                    <td><button class="btn" onclick="agendarVisita('Moradia com piscina - Boane')">Agendar Visita</button></td>
+                    <td><strong>6.200.000 MT</strong></td>
+                    <td><a href="contacto.html" class="btn">Contactar</a></td>
                 </tr>
                 <tr class="linha-imovel" data-tipo="terreno">
-                    <td>Terreno 500m²</td>
+                    <td>Terreno 500m² - ideal para construção</td>
                     <td>Terreno</td>
                     <td>Marracuene</td>
-                    <td>950.000 MT</td>
-                    <td><button class="btn" onclick="agendarVisita('Terreno 500m² - Marracuene')">Agendar Visita</button></td>
+                    <td><strong>950.000 MT</strong></td>
+                    <td><a href="contacto.html" class="btn">Contactar</a></td>
                 </tr>
                 <tr class="linha-imovel" data-tipo="apartamento">
-                    <td>Apartamento T3</td>
+                    <td>Apartamento T3 - amplo e com boa luz</td>
                     <td>Apartamento</td>
                     <td>Maputo</td>
-                    <td>3.900.000 MT</td>
-                    <td><button class="btn" onclick="agendarVisita('Apartamento T3 - Maputo')">Agendar Visita</button></td>
+                    <td><strong>3.900.000 MT</strong></td>
+                    <td><a href="contacto.html" class="btn">Contactar</a></td>
                 </tr>
                 <tr class="linha-imovel" data-tipo="casa">
-                    <td>Casa de campo</td>
+                    <td>Casa de campo - ambiente tranquilo</td>
                     <td>Casa</td>
                     <td>Namaacha</td>
-                    <td>3.100.000 MT</td>
-                    <td><button class="btn" onclick="agendarVisita('Casa de campo - Namaacha')">Agendar Visita</button></td>
+                    <td><strong>3.100.000 MT</strong></td>
+                    <td><a href="contacto.html" class="btn">Contactar</a></td>
                 </tr>
             </tbody>
         </table>
-
-        <h2>Visitas Marcadas</h2>
-        <ul id="lista-visitas">
-        </ul>
-        <button class="btn" onclick="limparVisitas()">Limpar Lista</button>
     </main>
 
     <footer>
         <p>CasaNova Imobiliária &copy; 2026</p>
-        <p>Telefone: 84 123 4567 | Email: info@casanova.co.mz</p>
+        <p>Telefone: +258 84 123 4567 | Email: info@casanova.co.mz</p>
         <p><a href="contacto.html">Fale connosco</a></p>
     </footer>
 
