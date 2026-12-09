@@ -83,6 +83,14 @@ p {
     margin-bottom: 12px;
 }
 
+/* Preço dos imóveis */
+.preco {
+    color: #1a3c34;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
 /* Imagens - tamanho bom para desktop */
 .img-destaque {
     width: 100%;
@@ -148,7 +156,6 @@ table tbody tr:hover {
 
 .formulario input[type="text"],
 .formulario input[type="email"],
-.formulario input[type="tel"],
 .formulario select,
 .formulario textarea {
     width: 100%;
@@ -157,6 +164,23 @@ table tbody tr:hover {
     border: 1px solid #ccc;
     border-radius: 6px;
     font-size: 15px;
+}
+
+.formulario input[type="tel"] {
+    width: 220px;
+    padding: 12px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    display: inline-block;
+}
+
+.prefixo {
+    font-weight: bold;
+    color: #1a3c34;
+    font-size: 16px;
+    margin-right: 6px;
 }
 
 .formulario textarea {
