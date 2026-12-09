@@ -21,10 +21,10 @@ function validarFormulario(event) {
         temErro = true;
         mensagemErro = mensagemErro + "O email é obrigatório.\n";
     } else {
-        /* Verificar se tem @ no email */
-        if (email.indexOf("@") == -1) {
+        /* Verificar se tem @ e ponto no email */
+        if (email.indexOf("@") == -1 || email.indexOf(".") == -1) {
             temErro = true;
-            mensagemErro = mensagemErro + "O email deve conter @.\n";
+            mensagemErro = mensagemErro + "O email deve ser válido (exemplo: nome@email.com).\n";
         }
     }
 
@@ -36,6 +36,13 @@ function validarFormulario(event) {
         if (telefone.length != 9 || isNaN(telefone)) {
             temErro = true;
             mensagemErro = mensagemErro + "O telefone deve ter exatamente 9 dígitos.\n";
+        } else {
+            /* Verificar se começa com 82, 83, 84, 85, 86 ou 87 */
+            var prefixo = telefone.substring(0, 2);
+            if (prefixo != "82" && prefixo != "83" && prefixo != "84" && prefixo != "85" && prefixo != "86" && prefixo != "87") {
+                temErro = true;
+                mensagemErro = mensagemErro + "O telefone deve começar com 82, 83, 84, 85, 86 ou 87.\n";
+            }
         }
     }
 
